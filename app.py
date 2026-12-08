@@ -26,7 +26,7 @@ model = genai.GenerativeModel("gemini-3-flash-preview")
 # =============================
 # PAGE CONFIG
 # =============================
-st.set_page_config(page_title="SDO Masbate City Project DESA", layout="wide")
+st.set_page_config(page_title="Project DESA (Daily Evaluation Summarizer App)", layout="wide")
 
 st.image("logo.gif", width=1400)
 st.title("SDO Masbate City Project DESA")
