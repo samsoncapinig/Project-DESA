@@ -29,7 +29,7 @@ model = genai.GenerativeModel("gemini-3-flash-preview")
 st.set_page_config(page_title="Project DESA (Daily Evaluation Summarizer App)", layout="wide")
 
 st.image("logo.gif", width=1400)
-st.title("SDO Masbate City Project DESA")
+st.title("Project DESA (Daily Evaluation Summarizer App)")
 st.markdown("Designed for faster data analysis and interpretation of evaluation results.")
 
 # =============================
